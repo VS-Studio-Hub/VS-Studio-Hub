@@ -12,8 +12,8 @@ Growing into a backend and cloud engineering role, contributing to reliable, pro
 
 ### Projects
 
-Portfolio: https://vs-studio-hub.github.io/venthan-francis-portfolio/
+Portfolio: https://venthanfrancis.github.io/venthan-francis-portfolio/
 
-MJAV Rubber Bands, B2B Wholesale Platform: https://github.com/VS-Studio-Hub/mjav-rubber-band-company
+MJAV Rubber Bands, B2B Wholesale Platform: https://github.com/venthanfrancis/mjav-rubber-band-company
 
 LinkedIn: https://www.linkedin.com/in/venthan-francis-michael-prakash
